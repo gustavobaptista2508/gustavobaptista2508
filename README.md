@@ -1,7 +1,7 @@
 # Olá, eu sou Luiz Gustavo 👋
 
 🎓 Bacharel em Sistemas de Informação pela Multivix  
-📚 Cursando Administração pela Faculdade Anhanguera  
+📚 Cursando Engenharia de Computação pela Faculdade Anhanguera  
 💼 Experiência com ERP Sankhya, processos administrativos e suporte a usuários  
 ⚙️ Interesse em desenvolvimento de sistemas, automação de processos e tecnologia aplicada ao negócio  
 
