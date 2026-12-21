@@ -1,35 +1,43 @@
-# Olá, eu sou Luiz Gustavo 👋
+# Olá, eu sou Luiz Gustavo Baptista 👋
 
-🎓 Bacharel em Sistemas de Informação pela Multivix  
-📚 Cursando Engenharia de Computação pela Faculdade Anhanguera  
-💼 Experiência com ERP Sankhya, processos administrativos e suporte a usuários  
-⚙️ Interesse em desenvolvimento de sistemas, automação de processos e tecnologia aplicada ao negócio  
+**Analista de Sistemas | Automação e Integração de Dados | ERP e Gestão de Processos**
 
-## 🚀 Sobre mim
+📍 Marataízes — Espírito Santo, Brasil
 
-Sou um profissional com experiência em tecnologia, processos administrativos, compras e operações. Atuei por aproximadamente 6 anos utilizando o ERP Sankhya na Jomad Transportes, apoiando rotinas operacionais, administrativas e de controle.
+## Sobre mim
 
-Tenho conhecimento em SQL, suporte a usuários, manutenção de computadores e desenvolvimento de sistemas, buscando sempre unir tecnologia e melhoria de processos.
+Bacharel em Sistemas de Informação pela Multivix e estudante de Engenharia de Computação pela Faculdade Anhanguera. Tenho experiência profissional em tecnologia, compras, suprimentos, logística e processos empresariais, com aproximadamente seis anos de atuação em compras e operações na JOMAD Transportes.
 
-## 🛠️ Tecnologias e conhecimentos
+Atuo no desenvolvimento e na implantação de soluções para integração de sistemas, automação de rotinas, análise de dados e melhoria de processos. Meu foco é conectar tecnologia às necessidades do negócio, com atenção à segurança, confiabilidade e eficiência operacional.
 
-- SQL
-- ERP Sankhya
-- C#
-- .NET
-- Git e GitHub
-- HTML, CSS e JavaScript
-- Suporte a usuários
-- Automação de processos
-- Análise e melhoria de processos
+## Tecnologias e competências
 
-## 📌 Projetos em destaque
+| Área | Conhecimentos |
+| --- | --- |
+| Desenvolvimento | Python, FastAPI, JavaScript, HTML, CSS, C#, .NET |
+| Dados | SQL, PostgreSQL, SQLite, ETL, dashboards e indicadores |
+| Integrações | APIs REST, ERP Sankhya, Bsoft, n8n |
+| Infraestrutura | Linux, Docker, Git, GitHub e monitoramento |
+| Inteligência artificial | IA generativa e automação de fluxos |
+| Negócios | Compras, suprimentos, logística, fornecedores, custos e processos |
 
-### GranaOK
-Sistema de controle financeiro pessoal em desenvolvimento, com foco em organização de receitas, despesas, lançamentos e gestão financeira.
+## Projetos e experiências aplicadas
 
-## 📫 Contato
+- **GranaOK:** sistema de gestão financeira pessoal em desenvolvimento.
+- **Integração fiscal e ERP:** soluções para organização de documentos eletrônicos e integração de dados empresariais.
+- **Automação logística:** integração de informações operacionais, abastecimentos e indicadores.
+- **Engenharia de dados:** rotinas de sincronização, consolidação e consulta de dados.
+- **Infraestrutura e IA:** monitoramento de serviços e automação de fluxos empresariais.
 
-📧 gustavo_hks@hotmail.com  
-📧 gustavo.hks@gmail.com  
-📱 (28) 99974-4614
+As experiências corporativas são apresentadas de forma resumida, respeitando a confidencialidade dos sistemas e dados das empresas.
+
+## Interesses profissionais
+
+Análise de Sistemas · Desenvolvimento de Software · Integrações · Engenharia de Dados · Automação · BI · Processos · Suprimentos
+
+Aberto a oportunidades presenciais no sul do Espírito Santo, híbridas e remotas.
+
+## Contato
+
+- E-mail: gustavo.hks@gmail.com
+- E-mail alternativo: gustavo_hks@hotmail.com
