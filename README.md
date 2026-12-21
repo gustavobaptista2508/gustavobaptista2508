@@ -23,9 +23,14 @@ Tenho interesse em desenvolvimento de software, bancos de dados e tecnologia apl
 
 ## Projetos
 
-**GranaOK:** sistema de controle financeiro pessoal em desenvolvimento.
+- **NFes Hub:** sistema de gestão de documentos fiscais eletrônicos, consulta de notas, integração com ERP e automação de rotinas fiscais.
+- **Automação com WhatsApp:** integração de mensagens com sistemas empresariais, notificações operacionais e fluxos de atendimento automatizado.
+- **Nexos Mail:** solução de webmail e gestão de e-mails, com foco em segurança, administração e integração de serviços.
+- **Nexos Travel:** sistema em desenvolvimento para gestão de agências de turismo, reservas e pagamentos.
+- **Nexos IA:** plataforma de inteligência artificial aplicada à automação, integração de ferramentas e consulta de informações.
+- **GranaOK:** sistema de controle financeiro pessoal em desenvolvimento.
 
-No ambiente corporativo, trabalho com projetos de integração de documentos fiscais, controle de abastecimentos, consolidação de dados operacionais e monitoramento de serviços. Os códigos e dados internos desses projetos não são disponibilizados neste perfil.
+Também trabalho com projetos de controle de abastecimentos, consolidação de dados operacionais e monitoramento de serviços. Os códigos e dados internos dos projetos corporativos não são disponibilizados neste perfil.
 
 ## Contato
 
